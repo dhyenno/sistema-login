@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Criar conta</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Criar conta</h1>
+      <p>Preencha os dados para se registar.</p>
+
+      <form id="formRegistro">
+        <label for="nome">Nome completo</label>
+        <input id="nome" type="text" placeholder="O teu nome" required />
+
+        <label for="email">E-mail</label>
+        <input id="email" type="email" placeholder="teu@email.com" required />
+
+        <label for="senha">Senha</label>
+        <input
+          id="senha"
+          type="password"
+          placeholder="Mínimo de 8 caracteres"
+          minlength="8"
+          required
+        />
+
+        <button type="submit">Criar conta</button>
+      </form>
+
+      <p id="mensagem"></p>
+
+      <p>
+        Já tens uma conta?
+        <a href="login.html">Fazer login</a>
+      </p>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

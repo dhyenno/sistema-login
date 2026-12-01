@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fazer Login</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Bem-vindo!</h1>
+      <p>Entre na tua conta para continuar.</p>
+
+      <form id="formLogin">
+        <label for="email">E-mail</label>
+        <input type="email" id="email" placeholder="teu@email.com" required />
+
+        <label for="senha">Senha</label>
+        <input type="password" id="senha" placeholder="A tua senha" required />
+
+        <button type="submit">Entrar</button>
+      </form>
+
+      <p id="mensagem"></p>
+
+      <p>
+        Ainda não tens uma conta?
+        <a href="registro.html">Criar conta</a>
+      </p>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
